@@ -9,10 +9,10 @@
 
 | 버전 | 주소 | 주요 내용 |
 | --- | --- | --- |
-| v1 | 
-| v2 | 
-| v3 | 
-| v4 | https://merry-semifreddo-93dc1c.netlify.app
+| v1 | | 가상 처방전 인식
+| v2 | | 그림 아이콘, 길찾기, 음성안내
+| v3 | | 실제 지도와 도로, 현재위치 
+| v4 | https://merry-semifreddo-93dc1c.netlify.app | 실제 약 이름
 
 ## 주요 기능
 
