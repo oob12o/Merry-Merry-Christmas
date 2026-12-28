@@ -45,12 +45,18 @@
 ## 파일 구성
 
 ```text
-├── index.html                  실제 지도 버전 (기본)
-├── offline.html                인터넷 없이 쓰는 가상 지도 버전
-├── 가상처방전_선명.png          타그리소정 80mg, 30정
-├── 가상처방전_함량흐림.png      함량을 읽을 수 없는 시험용 사진
-├── README.md
-└── TEST_RESULTS.md             테스트 결과표
+├── index.html                      실제 지도 버전 (최신)
+├── offline.html                    인터넷 없이 쓰는 가상 지도 버전
+├── README.md                       프로젝트 설명
+├── TEST_RESULTS.md                 테스트 결과표
+├── 가상처방전/
+│   ├── 가상처방전_선명.png          타그리소정 80mg, 30정
+│   └── 가상처방전_함량흐림.png      함량을 읽을 수 없는 시험용 사진
+└── versions/                       버전별 기록
+    ├── index_v1.html
+    ├── index_v2.html
+    ├── index_v3.html
+    └── index_v4.html
 ```
 
 ## 코드 설명
